@@ -1,5 +1,5 @@
 # aastikmaurya-portfolio
-My Protfolio
+Personal site and shipped software.
 
 # Aastik Maurya – Full-Stack Developer | Freelancer | BCA Student | Data Engineer
 
@@ -41,23 +41,8 @@ I blend technical precision with creative design through my background in photog
 
 ## Projects
 
-### To-Do List Program
-A graphical productivity tracker built with JavaScript and Electron. Features include task notifications, progress analytics, and local data storage for offline tracking.
-
-### Advanced Calculator
-A web-based calculator supporting advanced mathematical, trigonometric, and statistical functions, developed using JavaScript and Tailwind CSS.
-
-### Hotel Management System
-A full-stack hotel management application using Node.js, Express, and MongoDB for room bookings, billing, and staff management.
-
-### Hospital Management System
-A Python Flask-based application using MySQL for managing patient records, appointments, and hospital administration.
-
-### Progress Tracker
-A goal-setting and tracking web application built with React and Firebase, supporting real-time updates and analytics.
-
-### Anime Nation Blog
-A blog platform for anime reviews and discussions, built on Blogger with custom CSS and responsive design.
+- **CodonDev** - [www.codondev.com](https://www.codondev.com): Deterministic web accessibility checks, Shopify script-tag diagnostics, and white-label agency audits.
+- **CodonDev EAA Action** - [github.com/aastikmaurya/codondev-eaa-action](https://github.com/aastikmaurya/codondev-eaa-action): MIT-licensed GitHub Action for WCAG 2.2 AA and EAA checks in CI.
 
 ---
 
